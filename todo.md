@@ -1,6 +1,6 @@
 # primary 
-- ngam model
-- warm start
+- ngam model (jo)
+- warm start (jo)
 - uptake rates
 - reproduction time
 - code modularization
