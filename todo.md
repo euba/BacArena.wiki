@@ -1,9 +1,11 @@
 # primary 
 - ngam model
-- reproduction time
-- discretisation of time
-- uptake rates
 - warm start
+- uptake rates
+- reproduction time
+- code modularization
 
-# secundary
+# secondary
 - diffusion model
+- chemotaxis
+- discretisation of time
