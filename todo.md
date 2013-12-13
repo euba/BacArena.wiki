@@ -1,9 +1,9 @@
 # primary 
 - ngam model (jo)
 - warm start (jo)
-- uptake rates
+- uptake rates (eu)
 - reproduction time
-- code modularization
+- code modularization (eu)
 
 # secondary
 - diffusion model
