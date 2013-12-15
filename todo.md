@@ -3,7 +3,7 @@
 - warm start (jo)
 - uptake rates (eu)
 - reproduction time
-- code modularization (eu)
+- code modularization (eu) -> new branch: oop
 
 # secondary
 - diffusion model (jo)
