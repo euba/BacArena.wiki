@@ -6,6 +6,6 @@
 - code modularization (eu)
 
 # secondary
-- diffusion model
-- chemotaxis
+- diffusion model (jo)
+- chemotaxis (eu)
 - discretisation of time
