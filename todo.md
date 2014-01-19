@@ -1,7 +1,6 @@
 # primary 
 - ngam model (jo)
 - warm start (jo)
-- uptake rates (eu)
 - reproduction time
 
 # secondary
@@ -9,3 +8,4 @@
 - chemotaxis (eu)
 - discretisation of time
 - code modularization (eu) -> new branch: oop
+- uptake rates (eu)
