@@ -1,4 +1,4 @@
 Welcome to the BacArena wiki!
 
-(Installation)
-(Roadmap)
+[Installation](Installation)
+[Roadmap](Roadmap)
