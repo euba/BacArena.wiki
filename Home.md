@@ -1,4 +1,4 @@
-Welcome to the BacArena wiki!
+#Welcome to the BacArena wiki!
 
-[Installation](Installation)
-[Roadmap](Roadmap)
+## [Installation](Installation)
+## [Roadmap](Roadmap)
