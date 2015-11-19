@@ -18,3 +18,4 @@
 - [ ] 3-dimensional environment
 - [ ] advanced data analysis methods
 - [ ] pde movement
+- [ ] parallelization
